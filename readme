@@ -1,12 +1,12 @@
-# Student Data Analysis with Pandas
+Student Data Analysis with Pandas
 
-##  Overview
+Overview
 
-**Student Data Analysis with Pandas** is a beginner-friendly Python data analysis project that demonstrates how **Pandas** can be used to load, inspect, and understand a CSV dataset.
+Student Data Analysis with Pandas is a beginner-friendly Python data analysis project that demonstrates how Pandas can be used to load, inspect, and understand a CSV dataset.
 
 The project performs basic dataset exploration, including checking the dataset structure, features, data types, descriptive statistics, and missing values.
 
-##  Objectives
+  Objectives
 
 * Load a CSV dataset into a Pandas DataFrame.
 * Inspect the first and last few records.
@@ -21,7 +21,7 @@ The project performs basic dataset exploration, including checking the dataset s
 * Explore unique values in categorical columns.
 * Make basic observations about the dataset.
 
-##  Dataset
+Dataset
 
 The project uses a student dataset containing **25 records and 7 features**.
 
@@ -35,19 +35,19 @@ The project uses a student dataset containing **25 records and 7 features**.
 | `Attendance_Percentage` | Student's attendance percentage             |
 | `City`                  | City of the student                         |
 
-##  Technologies Used
+Technologies Used
 
-* **Python 3**
-* **Pandas**
-* **Jupyter Notebook**
-* **Google Colab**
-* **Visual Studio Code**
+* Python 3
+* Pandas
+* Jupyter Notebook
+* Google Colab
+* Visual Studio Code
 
-##  Analysis Performed
+Analysis Performed
 
 The notebook demonstrates several important Pandas operations:
 
-### Dataset Inspection
+Dataset Inspection
 
 ```python
 df.head()
@@ -57,7 +57,7 @@ df.sample()
 
 These functions are used to view the beginning, end, and random records of the dataset.
 
-### Dataset Structure
+Dataset Structure
 
 ```python
 df.shape
@@ -68,7 +68,7 @@ df.dtypes
 
 These operations help understand the size, features, index, and data types of the dataset.
 
-### Dataset Information
+Dataset Information
 
 ```python
 df.info()
@@ -76,7 +76,7 @@ df.info()
 
 Provides information about the DataFrame, including the number of entries, columns, non-null values, and data types.
 
-### Descriptive Statistics
+Descriptive Statistics
 
 ```python
 df.describe()
@@ -91,7 +91,7 @@ Generates statistical information such as:
 * Maximum
 * Quartiles
 
-### Missing Value Analysis
+Missing Value Analysis
 
 ```python
 df.isnull().sum()
@@ -101,7 +101,7 @@ This is used to identify the number of missing values present in each column.
 
 The notebook also calculates the percentage of missing values to better understand the quality of the dataset.
 
-##  Project Structure
+Project Structure
 
 ```text
 Student Data Analysis with Pandas/
@@ -111,7 +111,7 @@ Student Data Analysis with Pandas/
 └── README.md
 ```
 
-##  How to Run
+How to Run
 
 ### 1. Install Python
 
